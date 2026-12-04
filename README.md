@@ -22,7 +22,8 @@ The application features a collection of drawing tools, a color palette, customi
 
 ## Screenshots
 
-<!-- Add application screenshots here -->
+SOON
+
 
 ## Platform
 
@@ -64,4 +65,4 @@ Your drawings are stored in:
 
 ## License
 
-See the repository license for usage and distribution terms.
+MIT License
