@@ -9,16 +9,18 @@ The application features a collection of drawing tools, a color palette, customi
 
 ## Features
 
-- **Image Support** – Open PNG and BMP images.
-- **Drawing Tools** – Pencil, eraser, line, rectangle, circle, triangle, and fill bucket.
-- **Outline Tool** – Create borders around connected areas.
-- **Color Palette** – Choose from 16 built-in colors.
-- **Custom Canvas** – Create canvases with predefined or custom dimensions.
-- **Zoom Controls** – Multiple zoom levels for precise pixel editing.
-- **Adjustable Brush** – Change brush size while drawing.
-- **Undo System** – Undo previous drawing operations.
-- **Shape Filling** – Draw filled or outlined shapes.
-- **File Management** – Open and save your artwork.
+- **Tools:** pencil, eraser, line, rectangle, circle, triangle, paint bucket, outline
+- **Shape fill** toggle (filled or outline-only shapes)
+- **Brush size** 1-8 (round brush) and zoom levels x1-x8 with an automatic pixel grid
+- **Pen-down mode:** the cursor paints while you move it
+- **24-color palette** plus a **custom RGB color** picker
+- **Undo** (up to 5 steps, including canvas resizes)
+- **New canvas:** presets (8x8 to 160x100) or custom size (up to 500x500)
+- **Open / Save BMP**, Save, and Save as new (default folder `~/Pictures/AdvPainter`)
+- **Open GIF:** choose which frame to import (GIFs can't be saved, so Save asks for a new BMP name)
+- **Append image:** insert any image from the file browser with a live placement preview
+- **Add text:** rendered with a transparent background in the selected color
+- **Resize canvas:** grow or crop from the top, bottom, left or right with a live preview
 
 ## Screenshots
 
@@ -50,6 +52,7 @@ Download the latest `.deb` package from the [Releases](../../releases) page and 
 | S | Save |
 | U | Undo |
 | H | Help |
+| - or + | zoom in or out |
 
 ## File Storage
 
