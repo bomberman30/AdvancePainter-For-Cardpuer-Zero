@@ -58,7 +58,7 @@ Download the latest `.deb` package from the [Releases](../../releases) page and 
 
 Your drawings are stored in:
 
-`~/AdvPainter/`
+`~/HOME/Pictures/AdvPainter/`
 
 ## Built With
 
