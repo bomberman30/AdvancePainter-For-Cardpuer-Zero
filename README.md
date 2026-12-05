@@ -24,8 +24,8 @@ The application features a collection of drawing tools, a color palette, customi
 
 ## Screenshots
 
-SOON
-
+<img src="screenshots/1.png?raw=true">
+<img src="screenshots/2.png?raw=true">
 
 ## Platform
 
